@@ -43,6 +43,28 @@ Open to internships, research collaborations and AI/ML roles.
 
 ---
 
+<!--
+## Research
+
+| Paper | Published in | Links |
+|:--|:--|:--|
+| PAPER TITLE | VENUE, YEAR | [Paper](PAPER_URL) · [Code](REPO_URL) |
+
+---
+-->
+
+<!--
+## Experience
+
+### ROLE · ORGANIZATION
+*START MONTH YEAR to END MONTH YEAR*
+
+- WHAT YOU BUILT, WITH WHICH TOOLS
+- WHAT CHANGED BECAUSE OF IT
+
+---
+-->
+
 ## Toolbox
 
 **Languages**
