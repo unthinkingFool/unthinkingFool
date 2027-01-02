@@ -1,304 +1,87 @@
- <div align="center">
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Swapnil Das, AI/ML engineering student at BUET CSE">
+</p>
 
-<!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Swapnil%20Das&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=AI%20%7C%20ML%20Engineer%20%7C%20BUET%20CSE%20%2724&descColor=8b949e&descAlignY=60&animation=fadeIn" width="100%"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/swapnil-das-603824236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://github.com/unthinkingFool?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-21262D?style=for-the-badge&logo=github" alt="All repositories"></a>
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+Intelligent+Systems+%F0%9F%A4%96;GenAI+%7C+LLM+%7C+Agentic+AI+Engineer;ML+Core+Fundamentals+%7C+Deep+Learning;SQL+%7C+Databases+%7C+System+Design;MLOps+%7C+Docker+%7C+AWS+%7C+Deployment;Building+in+Public+%E2%80%94+One+Commit+at+a+Time+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+I learn a method by implementing it: backpropagation in NumPy, the original Transformer in PyTorch, retrieval strategies one notebook at a time. I'm now working on how to evaluate these systems and turn them into reliable applications.
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/swapnil-das-603824236/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/unthinkingFool">
-  <img src="https://img.shields.io/badge/GitHub-unthinkingFool-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/unthinkingFool?tab=repositories">
-  <img src="https://img.shields.io/badge/Repos-28-58a6ff?style=for-the-badge&logo=files&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=unthinkingFool&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/unthinkingFool?style=for-the-badge&color=58a6ff&labelColor=0d1117&label=FOLLOWERS" />
-
-</div>
+Open to internships, research collaborations and AI/ML roles.
 
 ---
 
-## 👨‍💻 About Me
+## Selected work
 
-```python
-class SwapnilDas:
-    role = "Undergrad @ BUET CSE · Student ID: 2405016"
+<!-- projects:start -->
+<p align="center">
+  <a href="https://github.com/unthinkingFool/AttentionIsAllYouNeed"><img src="assets/transformer.svg" width="32%" alt="Transformer: The original architecture in PyTorch, applied to English to Bengali translation."></a>
+  <a href="https://github.com/unthinkingFool/equation-verifier"><img src="assets/autograd.svg" width="32%" alt="Autograd Explorer: Turns an equation into a graph and animates forward and backward passes."></a>
+  <a href="https://github.com/unthinkingFool/Corrective-RAG"><img src="assets/crag.svg" width="32%" alt="Corrective RAG: Grades retrieved documents, rewrites weak queries and searches the web."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/unthinkingFool/Self-RAG"><img src="assets/selfrag.svg" width="32%" alt="Self-RAG: Decides when to retrieve, then checks and revises its own answer."></a>
+  <a href="https://github.com/unthinkingFool/Advanced-RAG-Techniques"><img src="assets/advanced-rag.svg" width="32%" alt="Advanced RAG: Chunking and indexing strategies for retrieval, including RAPTOR."></a>
+  <a href="https://github.com/unthinkingFool/OfficeMate"><img src="assets/officemate.svg" width="32%" alt="OfficeMate: Enterprise agent designed around permissions and approvals. Early build."></a>
+</p>
+<!-- projects:end -->
 
-    mission = "Become a world-class AI/ML Engineer — fundamentals to production"
+<p align="center"><a href="https://equation-verifier.vercel.app/">Try Autograd Explorer live</a></p>
 
-    interests = [
-        "Machine Learning & Deep Learning",
-        "LLM Engineering & Generative AI",
-        "RAG & Agentic AI Systems",
-        "Database Engineering & SQL",
-        "System Design & Distributed Systems",
-        "MLOps & Production AI"
-    ]
+### More projects
 
-    philosophy = "Understand the fundamentals. Build from scratch. Ship to production."
-
-    building_in_public = True
-
-    def ambition(self):
-        return "Ship production-grade AI systems. Get recruited. Make an impact."
-```
-
-I'm a Computer Science student at **BUET**, focused on developing a deep understanding of AI/ML — from mathematical foundations and neural network internals to production-grade intelligent systems.
-
-My goal isn't narrow specialization. It's **end-to-end AI engineering mastery**: understanding why a gradient vanishes, building intelligent systems, designing scalable architectures, and deploying and monitoring models in production.
+| Category | Project | What's inside |
+|:--|:--|:--|
+| Models | [GPT from scratch](https://github.com/unthinkingFool/neetcode-gpt) | BPE tokenizer to KV-cache, from NeetCode ML course problems |
+| Models | [Neural networks from scratch](https://github.com/unthinkingFool/neural-network-from-scratch) | Perceptrons, backpropagation and CNN architectures |
+| Retrieval | [Graph RAG](https://github.com/unthinkingFool/Graph-RAG) | Retrieval over a Neo4j knowledge graph |
+| Data | [SQL warehouse + NL2SQL](https://github.com/unthinkingFool/sql-data-warehouse-with-NL2SQL-ai-integration) | Layered warehouse with natural-language querying |
 
 ---
 
+## Toolbox
+
+**Languages**
+
+<p><img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java&theme=dark" height="44" alt="python,ts,js,cpp,java"></p>
+
+**Machine learning and deep learning**
+
+<p><img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" height="44" alt="pytorch,tensorflow"></p>
+
+**LLMs and agents**
+
+<p><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/MCP-24292F?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"> <img src="https://img.shields.io/badge/Hugging_Face-24292F?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"></p>
+
+**Retrieval and vector stores**
+
+<p><img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"> <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"> <img src="https://img.shields.io/badge/ChromaDB-444444?style=for-the-badge" alt="ChromaDB"></p>
+
+**Backend, web and databases**
+
+<p><img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,react,postgres&theme=dark" height="44" alt="fastapi,nodejs,express,react,postgres"></p>
+
+**MLOps and tooling**
+
+<p><img src="https://skillicons.dev/icons?i=git,githubactions,aws&theme=dark" height="44" alt="git,githubactions,aws"> <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"></p>
 
 ---
 
-## 🧠 Technical Arsenal
+## Currently
 
-<div align="center">
-
-### 💻 Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,c,typescript,javascript&theme=dark" height="50"/>
-
-### 🤖 Machine Learning & Deep Learning
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" height="50"/>
-<br/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-
-### 🧬 Generative AI & LLM Engineering
-
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white"/>
-<img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<br/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-Design%20%26%20Evaluation-58a6ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Model%20Fine--Tuning-LLM%20Adaptation-58a6ff?style=for-the-badge"/>
-
-### 🔎 RAG & Knowledge Systems
-
-<img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-58a6ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-0A1628?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-Vector%20Search-0057e7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HuggingFace%20Embeddings-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-
-### 🕸️ Agentic AI & Multi-Agent Systems
-
-<img src="https://img.shields.io/badge/LangGraph-Agent%20Orchestration-1C3C3C?style=for-the-badge&logo=langchain&logoColor=green"/>
-<img src="https://img.shields.io/badge/Tool%20Calling-Function%20Execution-58a6ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Stateful%20Workflows-Agent%20Memory-58a6ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multi--Agent%20Systems-Coordination-58a6ff?style=for-the-badge"/>
-
-### 🗄️ Databases & Data Engineering
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb&theme=dark" height="50"/>
-<br/>
-<img src="https://img.shields.io/badge/SQL-Query%20Engineering-4479A1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Vector%20Databases-ChromaDB%20%7C%20FAISS-0057e7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Database%20Design-Advanced%20SQL-4479A1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Pipelines-ETL%20%7C%20ELT-58a6ff?style=for-the-badge"/>
-
-### ⚙️ Backend & Full-Stack Engineering
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&theme=dark" height="50"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=react,typescript,mongodb,html,css&theme=dark" height="50"/>
-<br/>
-<img src="https://img.shields.io/badge/REST%20APIs-API%20Development-58a6ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT-Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Mongoose-MongoDB%20ODM-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-
-### 🚀 MLOps, Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,aws,git,github&theme=dark" height="50"/>
-<br/>
-<img src="https://img.shields.io/badge/MLflow-Experiment%20Tracking-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-Model%20Serving-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/CI%2FCD-Automation-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-EC2%20%7C%20S3%20%7C%20Lambda-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Model%20Monitoring-Performance%20%26%20Drift-58a6ff?style=for-the-badge"/>
-
-### 🏗️ System Design & Architecture
-
-<img src="https://img.shields.io/badge/High%20Level%20Design-HLD-58a6ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Low%20Level%20Design-LLD-58a6ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Distributed%20Systems-Architecture-58a6ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Design%20Patterns-Software%20Architecture-58a6ff?style=for-the-badge"/>
-
-### 📊 Data Science & Analytics
-
-<img src="https://skillicons.dev/icons?i=numpy,opencv,anaconda&theme=dark" height="50"/>
-<br/>
-<img src="https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kaggle-Data%20Science-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-
-</div>
+- Building OfficeMate
+- Studying LLM and RAG evaluation
+- Next: deployment and monitoring for AI agents
 
 ---
 
-## 🎯 Engineering Roadmap
+## Activity
 
-| Domain | What I'm Building Toward | Status |
-|:---|:---|:---:|
-| **ML Core Fundamentals** | Loss functions · Backprop · Optimization · Regularization · NumPy from scratch | ✅ Active |
-| **Deep Learning** | PyTorch · NN diagnostics · Dead neurons · Vanishing/exploding gradients · Architecture design | ✅ Active |
-| **GenAI & LLM Engineering** | RAG · Multi-agent (LangGraph) · Prompt engineering · Vector search · Embeddings | ✅ Active |
-| **SQL & Database Engineering** | Advanced queries · Window functions · Schema design · Query optimization · Multi-dialect | ✅ Active |
-| **System Design & Architecture** | HLD/LLD · Distributed systems · Scalability · CAP theorem · Design patterns | ✅ Active |
-| **Deployment & MLOps** | FastAPI · Docker · AWS · MLflow · Kubernetes · GitHub Actions CI/CD | 🔄 Building |
-| **Monitoring & Observability** | Model drift · Performance tracking · Logging · Production reliability | 📚 Learning |
-
----
-
-## 🏗️ My Learning Architecture
-
-```text
-                          BUET CSE Core
-                                │
-                                ▼
-               Algorithms & Data Structures
-                                │
-                                ▼
-                      AlgoViz (JavaFX)
-                                │
-                                ▼
-               Python · ML Core Fundamentals
-                                │
-                  ┌─────────────┴─────────────┐
-                  ▼                           ▼
-      SQL · Database Engineering      Deep Learning (PyTorch)
-     30-chapter mastery · complex       NeetCode DL · Neural diagnostics
-     query sets · schema design         dead neurons · vanishing gradients
-                  │                           │
-                  └─────────────┬─────────────┘
-                                ▼
-               LLM Systems & GenAI Engineering
-              ChromaDB · FAISS · LangChain · Groq
-              Prompt Engineering · Vector Search · RAG
-                                │
-                                ▼
-               Agentic AI & Multi-Agent Systems
-              CodeKori (Planner → Architect → Coder)
-              LangGraph · Pydantic · Tool orchestration
-                                │
-                  ┌─────────────┴─────────────┐
-                  ▼                           ▼
-      System Design & Architecture    MLOps & Deployment
-     HLD/LLD · Distributed systems     FastAPI · Docker · AWS
-     Scalability · CAP theorem         MLflow · Kubernetes · CI/CD
-                  │                           │
-                  └─────────────┬─────────────┘
-                                ▼
-               Monitoring & Production Reliability
-              Model drift · Performance tracking · Observability
-```
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<!-- PROFILE CONTRIBUTION OVERVIEW -->
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=unthinkingFool&theme=github_dark" />
-
-<br/><br/>
-
-<!-- GITHUB STATS -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=unthinkingFool&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unthinkingFool&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
-
-<br/><br/>
-
-<!-- CONTRIBUTION STREAK -->
-<img width="80%" src="https://streak-stats.demolab.com?user=unthinkingFool&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF&sideLabels=79C0FF&dates=8B949E&currStreakNum=FFFFFF&sideNums=C9D1D9" />
-
-<br/><br/>
-
-<!-- CONTRIBUTION ACTIVITY -->
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=unthinkingFool&bg_color=0D1117&color=79C0FF&line=58A6FF&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true&custom_title=Contribution%20Activity" />
-
-<br/><br/>
-
-<!-- LANGUAGE ANALYTICS -->
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=unthinkingFool&theme=github_dark" />
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=unthinkingFool&theme=github_dark" />
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=unthinkingFool&theme=github_dark&utcOffset=6" />
-
-</div>
-
-## 🌱 Building in Public
-
-I document my learning journey on **LinkedIn** and **GitHub** — every concept mastered, every project shipped, and every bug squashed.
-
-**Topics I regularly explore:**
-
-`#MachineLearning` `#DeepLearning` `#GenAI` `#LLMEngineering` `#AgenticAI`
-
-`#SQL` `#DatabaseEngineering` `#SystemDesign` `#MLOps` `#Deployment` `#BUET` `#BuildingInPublic`
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/swapnil-das-603824236/">
-  <img src="https://img.shields.io/badge/Follow%20the%20Journey-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/swapnil-das-603824236/">
-  <img src="https://img.shields.io/badge/LinkedIn-Swapnil%20Das-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/unthinkingFool">
-  <img src="https://img.shields.io/badge/GitHub-@unthinkingFool-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Open to:** Internships · Research Collaborations · Hackathons · AI/ML Roles
-
-<br/>
-
-*"Understand deeply. Build intelligently. Ship relentlessly."*
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer&text=Thanks%20for%20visiting!%20Drop%20a%20%E2%AD%90%20if%20something%20helped&fontSize=14&fontColor=8b949e&animation=fadeIn" width="100%"/>
-
-</div>
-
-
-<div align="center">
-
-<img
-  src="https://raw.githubusercontent.com/unthinkingFool/unthinkingFool/output/github-contribution-grid-snake.svg"
-  width="100%"
-  alt="Electric Blue GitHub Contribution Snake"
-/>
-
-</div>
-
+<p>
+  <img src="assets/overview.dark.svg" width="100%" alt="GitHub activity overview">
+</p>
+<p>
+  <img src="assets/composition.dark.svg" width="100%" alt="GitHub language and repository composition">
+</p>
