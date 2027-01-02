@@ -104,8 +104,8 @@ Open to internships, research collaborations and AI/ML roles.
 ## Activity
 
 <p>
-  <img src="assets/overview.dark.svg" width="100%" alt="GitHub activity overview">
+  <img src="assets/overview.svg" width="100%" alt="GitHub activity overview">
 </p>
 <p>
-  <img src="assets/composition.dark.svg" width="100%" alt="GitHub language and repository composition">
+  <img src="assets/contribution.svg" width="100%" alt="GitHub language and repository composition">
 </p>
