@@ -17,14 +17,17 @@ Open to internships, research collaborations and AI/ML roles.
 
 <!-- projects:start -->
 <p align="center">
-  <a href="https://github.com/unthinkingFool/AttentionIsAllYouNeed"><img src="assets/transformer.svg" width="32%" alt="Transformer: The original architecture in PyTorch, applied to English to Bengali translation."></a>
-  <a href="https://github.com/unthinkingFool/equation-verifier"><img src="assets/autograd.svg" width="32%" alt="Autograd Explorer: Turns an equation into a graph and animates forward and backward passes."></a>
-  <a href="https://github.com/unthinkingFool/Corrective-RAG"><img src="assets/crag.svg" width="32%" alt="Corrective RAG: Grades retrieved documents, rewrites weak queries and searches the web."></a>
+  <a href="https://github.com/unthinkingFool/AttentionIsAllYouNeed"><img src="assets/attentionisallyouneed.svg" width="32%" alt="Transformer: The original architecture in PyTorch, applied to English to Bengali translation."></a>
+  <a href="https://github.com/unthinkingFool/equation-verifier"><img src="assets/equation-verifier.svg" width="32%" alt="Autograd Explorer: Turns an equation into a graph and animates forward and backward passes."></a>
+  <a href="https://github.com/unthinkingFool/Corrective-RAG"><img src="assets/corrective-rag.svg" width="32%" alt="Corrective RAG: Grades retrieved documents, rewrites weak queries and searches the web."></a>
 </p>
 <p align="center">
-  <a href="https://github.com/unthinkingFool/Self-RAG"><img src="assets/selfrag.svg" width="32%" alt="Self-RAG: Decides when to retrieve, then checks and revises its own answer."></a>
-  <a href="https://github.com/unthinkingFool/Advanced-RAG-Techniques"><img src="assets/advanced-rag.svg" width="32%" alt="Advanced RAG: Chunking and indexing strategies for retrieval, including RAPTOR."></a>
+  <a href="https://github.com/unthinkingFool/Self-RAG"><img src="assets/self-rag.svg" width="32%" alt="Self-RAG: Decides when to retrieve, then checks and revises its own answer."></a>
+  <a href="https://github.com/unthinkingFool/Advanced-RAG-Techniques"><img src="assets/advanced-rag-techniques.svg" width="32%" alt="Advanced RAG: Chunking and indexing strategies for retrieval, including RAPTOR."></a>
   <a href="https://github.com/unthinkingFool/OfficeMate"><img src="assets/officemate.svg" width="32%" alt="OfficeMate: Enterprise agent designed around permissions and approvals. Early build."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/unthinkingFool/sql-data-warehouse-with-NL2SQL-ai-integration"><img src="assets/sql-data-warehouse-with-nl2sql-ai-integration.svg" width="32%" alt="NL2SQL Warehouse: Layered SQL warehouse that you can query in plain English."></a>
 </p>
 <!-- projects:end -->
 
@@ -37,7 +40,6 @@ Open to internships, research collaborations and AI/ML roles.
 | Models | [GPT from scratch](https://github.com/unthinkingFool/neetcode-gpt) | BPE tokenizer to KV-cache, from NeetCode ML course problems |
 | Models | [Neural networks from scratch](https://github.com/unthinkingFool/neural-network-from-scratch) | Perceptrons, backpropagation and CNN architectures |
 | Retrieval | [Graph RAG](https://github.com/unthinkingFool/Graph-RAG) | Retrieval over a Neo4j knowledge graph |
-| Data | [SQL warehouse + NL2SQL](https://github.com/unthinkingFool/sql-data-warehouse-with-NL2SQL-ai-integration) | Layered warehouse with natural-language querying |
 
 ---
 
